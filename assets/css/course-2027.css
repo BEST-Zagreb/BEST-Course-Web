@@ -18,11 +18,10 @@
 #contact [data-colibri-id="412-f14"] a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 #features [data-colibri-id="1390-c28"], #features [data-colibri-id="1390-c33"] { width: 100%; }
 #features .style-local-1390-c28-outer, #features .style-local-1390-c33-outer { flex: 0 0 40%; max-width: 40%; }
-[data-colibri-id="406-h31"][aria-disabled="true"] { pointer-events: none; }
 a:focus-visible { outline: 3px solid #eaaa42; outline-offset: 5px; }
 .course-contacts { width: 100%; margin: 0 0 56px; text-align: center; }
 .course-contacts h3 { margin: 0 0 36px; font-size: clamp(24px, 2.6vw, 32px); font-weight: 700; line-height: 1.25; color: #242424; }
-.course-contacts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; gap: 48px; }
+.course-contacts-grid { display: grid; grid-template-columns: minmax(0, 300px); justify-content: center; gap: 48px; }
 .course-contact { min-width: 0; }
 .course-contact-photo { display: block; width: 160px; height: 160px; margin: 0 auto 20px; border-radius: 50%; overflow: hidden; background: #e3ece9; }
 .course-contact-photo img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1.5); transform-origin: 50% 38%; }
@@ -47,3 +46,17 @@ a:focus-visible { outline: 3px solid #eaaa42; outline-offset: 5px; }
   .course-contacts-grid { grid-template-columns: minmax(0, 320px); gap: 40px; }
   #features .style-local-1390-c28-outer, #features .style-local-1390-c33-outer { flex: 0 0 100%; max-width: 100%; }
 }
+
+/* Booking link for prospective course partners. */
+#contact .course-partnership { display: flex; align-items: center; justify-content: space-between; gap: 28px; width: 100%; margin: 0 auto 56px; padding: 32px; border: 1px solid #cfe4dc; border-radius: 12px; background: #fff; scroll-margin-top: 90px; }
+#contact .course-partnership-copy { flex: 1 1 0; min-width: 0; text-align: left; }
+#contact .course-partnership h3 { margin: 0 0 12px; font-size: clamp(24px, 2.6vw, 32px); font-weight: 700; line-height: 1.25; color: #242424; }
+#contact .course-partnership p { margin: 0; font-size: 16px; line-height: 1.6; color: #3d3d3d; }
+#contact a.course-partner-button { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; max-width: 100%; padding: 15px 24px; border: 2px solid #00835f; border-radius: 28px; background: #00835f; color: #fff; font-size: 14px; font-weight: 700; line-height: 1.4; text-align: center; text-decoration: none; text-transform: uppercase; transition: background-color .2s, border-color .2s; }
+#contact a.course-partner-button:hover { border-color: #006c4e; background: #006c4e; color: #fff; }
+@media (max-width: 767px) {
+  #contact .course-partnership { flex-direction: column; gap: 20px; padding: 28px 20px; }
+  #contact .course-partnership-copy { text-align: center; }
+}
+
+#hero .course-application-deadline { margin: 18px 0 0; color: #fff; font-size: 16px; line-height: 1.5; text-align: center; }
